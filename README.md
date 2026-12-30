@@ -2,7 +2,7 @@
 
 ## Overview
 
-The Sensor-Driven Adaptive Sanitation Protocol is an IoT-based hygiene monitoring system built on the NodeMCU ESP32-S platform. It uses gas and IR sensors to detect sanitation issues in public restrooms in real time. The system automates exhaust fan control, provides staff alerts through a buzzer and LCD display, and includes keypad-based authentication for cleaning staff acknowledgment. All sensor data is processed locally and can be transmitted to a cloud dashboard for centralized monitoring.
+The Sensor-Driven Adaptive Sanitation Protocol is an IoT-based hygiene monitoring system built on the Devkit ESP32 platform. It uses gas and IR sensors to detect sanitation issues in public restrooms in real time. The system automates exhaust fan control, provides staff alerts through a buzzer and LCD display, and includes keypad-based authentication for cleaning staff acknowledgment. All sensor data is processed locally and can be transmitted to a cloud dashboard for centralized monitoring.
 
 The system ensures continuous environmental monitoring of air quality, floor conditions, and occupancy while enforcing staff accountability through secure PIN verification. This provides a reliable, automated solution for maintaining hygiene standards in high-traffic public facilities.
 
@@ -106,7 +106,7 @@ The system is implemented in seven progressive phases:
 
 | S. No | Component | Part No. / Model | Phase | Qty | Unit Cost | Total Cost |
 |-------|------------------------------------|-------------------------------------------|------------|-----|-----------|------------|
-| 1 | NodeMCU ESP32-S | NodeMCU ESP32-S (38-pin) | All | 1 | ₹455 | ₹455 |
+| 1 | DevKit ESP32 | DevKit ESP32 (38-pin) | All | 1 | ₹455 | ₹455 |
 | 2 | IR Sensor | FC-51 / TCRT5000 | Phase 3 | 1 | ₹29 | ₹29 |
 | 3 | Gas Sensor H₂S | Fermion MEMS Gas Detection Sensor (H₂S) | Phase 4 | 1 | ₹988 | ₹988 |
 | 4 | Gas Sensor NH₃ | Fermion MEMS Gas Detection Sensor (NH₃) | Phase 4 | 1 | ₹875 | ₹875 |
