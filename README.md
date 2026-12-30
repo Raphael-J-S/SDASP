@@ -22,7 +22,7 @@ The Sensor Driven Adaptive Sanitation Protocol (SDASP) is an intelligent IoT-bas
 
 ## ESP32 Pin Assignment
 
-![ESP32 Pin Assignment - Project Wiring Reference](https://github.com/Awad235/Sensor-Driven-Adaptive-Sanitation-Protocol/blob/main/diagram/Esp32%20Pin%20assignment.jpeg)
+![ESP32 Pin Assignment - Project Wiring Reference](https://github.com/Raphael-J-S/SDASP/blob/main/diagram/SDASP%20pin%20assigment%20diagram.png)
 
 *Detailed pin mapping for all sensors, keypad, relay, buzzer, and LCD connections used in the project.*
 
