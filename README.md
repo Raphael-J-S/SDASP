@@ -18,7 +18,7 @@ The Sensor Driven Adaptive Sanitation Protocol (SDASP) is an intelligent IoT-bas
 
 ## Block Diagram
 
-![Smart Toilet Hygiene Monitoring System - Block Diagram](https://github.com/Awad235/Sensor-Driven-Adaptive-Sanitation-Protocol/blob/main/diagram/SDASP%20block%20diagram.png)
+![Smart Toilet Hygiene Monitoring System - Block Diagram](https://github.com/Raphael-J-S/SDASP/blob/main/diagram/SDASP%20pin%20assigment%20diagram.png)
 
 ## ESP32 Pin Assignment
 
